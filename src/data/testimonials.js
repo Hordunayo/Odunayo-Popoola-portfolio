@@ -13,7 +13,7 @@ export const Testimonials = [
     id: 2,
     name: "Samuel Oguniyi",
     role: "Senior Web Developer",
-    company: "",
+    company: "Trivet Labs",
     image: "/images/testimonials/Sam.jpg",
     quote:
       "Working with Odunayo was a great experience. He built our website exactly how we wanted and even improved parts of the design. The performance and responsiveness are excellent.",

@@ -3,7 +3,7 @@ export const projects = [
     id: 1,
     title: "Mathematics Tutoring Platform",
     description:
-      "full-stack online shopping application with real-time inventory management, secure payment and all",
+      "Comprehensive online tutoring platform offering personalized math instruction, exam preparation, and structured learning support to help students build confidence and succeed.",
     image: "/images/projects/mathhaven-wordpress.png",
     category: "Wordpress",
     technologies: ["WordPress", "Elementor", "CSS", "PHP", "MYSQL"],

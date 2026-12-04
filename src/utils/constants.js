@@ -26,7 +26,7 @@ export const STATS = [
   { label: "Years Experience", value: "2+" },
   { label: "Projects Completed", value: "5+" },
   { label: "Technologies", value: "8+" },
-  { label: "Client Satisfaction", value: "90%" },
+  { label: "Client Satisfaction", value: "100%" },
 ];
 
 export const ABOUT_STATS = [
