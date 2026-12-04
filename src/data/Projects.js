@@ -1,6 +1,18 @@
 export const projects = [
   {
     id: 1,
+    title: "Student Portal",
+    description:
+      "Contributed to the frontend development of the Landmark Student Portal, building responsive and user-friendly interfaces that make it easier for students to access academic information and interact with essential portal features.",
+    image: "/images/projects/landmark.png",
+    category: "Full Stack",
+    technologies: ["React", "Node.js", "Paystack"],
+    metrics: "40% increase in conversion",
+    demoUrl: "https://portal.lmu.edu.ng/",
+    githubUrl: "",
+  },
+  {
+    id: 2,
     title: "Mathematics Tutoring Platform",
     description:
       "Comprehensive online tutoring platform offering personalized math instruction, exam preparation, and structured learning support to help students build confidence and succeed.",
@@ -12,7 +24,7 @@ export const projects = [
     githubUrl: "",
   },
   {
-    id: 2,
+    id: 3,
     title: "Space-Share",
     description:
       "A collaborative space-sharing platform that connects users with spaces to share or access. Contributed to backend development, including REST API implementation, database management, and server-side functionality.",
@@ -25,7 +37,7 @@ export const projects = [
   },
 
   {
-    id: 3,
+    id: 4,
     title: "Cairo Academy Website",
     description:
       "A bilingual preschool website built with WordPress to showcase Cairo Academy's educational programs, locations, and enrollment process. Contributed to website development, creating an engaging online presence that helps parents learn about the school and its offerings.",
@@ -37,7 +49,7 @@ export const projects = [
     githubUrl: "",
   },
   {
-    id: 4,
+    id: 5,
     title: "Freelancer Website Clone",
     description:
       "A responsive clone of the Freelancer platform built to sharpen my frontend development skills. Features clean layouts, interactive UI sections, responsive design, and smooth user experience across devices.",
